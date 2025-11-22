@@ -1,0 +1,79 @@
+.preview-content {
+    width: 100%;
+    height: 100%;
+    padding: 2rem;
+    text-align: left;
+    color: #1e293b;
+}
+
+.preview-header {
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.preview-header h2 {
+    font-size: 2rem;
+    color: #0f172a;
+    margin-bottom: 0.25rem;
+}
+
+.preview-title {
+    color: #3b82f6;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.preview-section {
+    margin-bottom: 1.5rem;
+}
+
+.preview-section h3 {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #64748b;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.preview-section p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #334155;
+}
+
+.preview-experience p {
+    margin-bottom: 0.5rem;
+}
+
+.download-btn {
+    margin-top: 2rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    background: #0f172a;
+    color: white;
+}
+
+.download-btn:hover {
+    background: #1e293b;
+    color: white;
+}
+
+.animate-spin {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
